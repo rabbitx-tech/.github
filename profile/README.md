@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://rabbit-xpress.web.app/brand/pulso-nacional/logos/logo-horizontal-light.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://rabbit-xpress.web.app/brand/pulso-nacional/logos/logo-horizontal-dark.svg">
-    <img src="https://rabbit-xpress.web.app/brand/pulso-nacional/logos/logo-horizontal-dark.svg" alt="Rabbit Xpress" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="https://rabbit-xpress.web.app/brand/pulso-nacional/logos/logo-horizontal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://rabbit-xpress.web.app/brand/pulso-nacional/logos/logo-horizontal-light.svg">
+    <img src="https://rabbit-xpress.web.app/brand/pulso-nacional/logos/logo-horizontal-light.svg" alt="Rabbit Xpress" width="420">
   </picture>
 </p>
 
